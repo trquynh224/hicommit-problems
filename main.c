@@ -2,7 +2,7 @@
 
 int main() {
   float h, w, BMI;
-  scanf("%f %f", &h, &w);
+  scanf("%f %f", &w, &h);
   BMI= w/((h/100)*(h/100));
 
   if (BMI<18.5){
