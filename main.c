@@ -1,11 +1,8 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  float h, w, BMI;
+  scanf("%f %f", &h &w);
+  BMI= w/(h/100)*2
+  return 0;
 }
