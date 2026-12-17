@@ -13,7 +13,7 @@ int main() {
     printf("B\n");
   }
   else if(dtb>=6.5){
-    printf(C+\n");
+    printf("C+\n");
   }
   else if(dtb>=5.5){
     printf("C\n");
