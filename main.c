@@ -23,7 +23,7 @@ int main() {
         soNgay = 31;
     }
 
-    if (d >= 1 || d <= soNgay || y < 1  ) {
+   if (d < 1 || d > soNgay) {
         printf("INVALID");
     } else {
         printf("VALID");
