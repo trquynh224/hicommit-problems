@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 int main() {
+  float gpa, min;  
   int abs;
-  float gpa, min; 
   scanf("%d %f %f", &abs, &gpa, &min);
   if(abs >3){
     printf("FAIL_ATTENDANCE\n");
