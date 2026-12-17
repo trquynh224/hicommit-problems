@@ -7,6 +7,6 @@ int main() {
   tong= n +1;
     i=i+1;
   }
-  printf("%d", tong)
+  printf("%d", tong);
   return 0;
 }
