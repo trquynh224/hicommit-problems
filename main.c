@@ -8,7 +8,7 @@ int main() {
     printf("INVALID");
   }
   else if (m==2){
-    if ( y 5 400 == 0 || (y % 4 ==0 && y % 100 !=0)){
+    if ( y % 400 == 0 || (y % 4 ==0 && y % 100 !=0)){
       maxDay = 29;
     } else {
     maxDay = 28;
