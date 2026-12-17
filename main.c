@@ -1,9 +1,12 @@
 #include <stdio.h>
 
 int main() {
-  int n, tong;
+  int n=0, tong=0, i=1 ;
   scanf("%d", &n);
-  tong= n +1
-  printf("%d", tong\n)
+  while(i<=n){
+  tong= n +1;
+    i=i+1;
+  }
+  printf("%d", tong)
   return 0;
 }
