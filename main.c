@@ -9,3 +9,4 @@ int main() {
   }
   printf("%d", tong);
   return 0;
+}
