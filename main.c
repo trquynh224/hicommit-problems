@@ -1,39 +1,33 @@
+
 #include <stdio.h>
 
 int main() {
-  int d, m, y;
-  int maxDay;
-  scanf("%d %d %d, &d, &m, &y");
-  if (m<1 || m > 12 || d<1 ||y<=0){
-    printf("INVALID");
-  }
-  else if (m==2){
-    if ( y % 400 == 0 || (y % 4 ==0 && y % 100 !=0)){
-      maxDay = 29;
-    } else {
-    maxDay = 28;
+    int d, m, y;
+    int soNgay;
+    scanf("%d%d%d", &d, &m, &y);
+    if (m < 1 || m > 12 || y < 1) {
+        printf("INVALID");
+        return 0;
     }
-  if (d<= maxDay){
-    printf("VALID");
-  } else {
-    printf("INVALID");
-  }
-  }
-else if( m==4 || m==6 || m==9|| m == 11){
-  if(d<=30){
-    printf("VALID");
-  } else {
-    printf("INVALID");
-  }
-}
-else{
-  if (d<= 31){
-    printf("VALID");
-  }
+    if (m == 2) {
+        if (y % 400 == 0 || (y % 4 == 0 && y % 100 != 0)) {
+            soNgay = 29;
+        } else {
+            soNgay = 28;
+        }
+    } 
+    else if (m == 4 || m == 6 || m == 9 || m == 11) {
+        soNgay = 30;
+    } 
     else {
-    printf("INVALID");
-  }
-}
-    
-  return 0;
+        soNgay = 31;
+    }
+
+    if (d >= 1 && d <= soNgay) {
+        printf("INVALID");
+    } else {
+        printf("VALID");
+    }
+
+    return 0;
 }
