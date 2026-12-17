@@ -3,7 +3,7 @@
 int main() {
   int abs;
   double gpa, min; 
-  scanf("%lf %lf %d, &gpa, &min, &abs");
+  scanf("%d %lf %lf, &abs, &gpa, &min");
   if(abs >3){
     printf("FAIL_ATTENDANCE\n");
   }
