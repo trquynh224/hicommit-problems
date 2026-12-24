@@ -2,7 +2,7 @@
 
 int main() {
   int n, x;
-  int d=0; a=0, k=0;
+  int d=0, a=0, k=0;
   scanf("%", &n);
   for (int i =1; i <= n; i = i+1){
     scanf("%d", &x);
@@ -16,6 +16,6 @@ int main() {
       k=k+1;
     }
   }
-  printf("%d %d %d", &d, &a &k);
+  printf("%d %d %d", &d, &a, &k);
   return 0;
 }
