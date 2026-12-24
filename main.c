@@ -7,7 +7,7 @@ int main() {
     dem=1;
   }
   else{
-    while (n>0){
+    while (n !=0){
       dem =n+1;
       n /=10;
     }
