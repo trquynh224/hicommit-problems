@@ -10,7 +10,7 @@ int main() {
       d=d+1;
     }
     else if(x<0){
-      a=a=1;
+      a=a-1;
     }
     else{
       k=k+1;
